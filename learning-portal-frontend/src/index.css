@@ -1,0 +1,22 @@
+body{
+    background:#f5f7fb;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card-title{
+    font-weight:bold;
+}
+
+.btn-primary{
+    border-radius:30px;
+}
